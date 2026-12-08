@@ -4,7 +4,13 @@ WindowsでBliss OSのAndroid端末を起動し、ホームとゲームをタブ�
 
 ## ダウンロード
 
-[GitHub Releases](https://github.com/akyn171/SumikaLauncher/releases) で新規端末向けの公開候補を選び、Windows x64用ZIPをダウンロードしてください。版ごとの変更点・検証結果・SHA-256は各リリースにあります。ソースコードは同じリリースのソースZIPで取得できます。
+現在の一般配布候補は **v0.1.0-candidate41** です。[Windows x64版ZIP](https://github.com/akyn171/SumikaLauncher/releases/download/v0.1.0-candidate41/SumikaLauncher-v0.1.0-candidate41-win-x64.zip) ／ [ビルド用ソースZIP](https://github.com/akyn171/SumikaLauncher/releases/download/v0.1.0-candidate41/SumikaLauncher-v0.1.0-candidate41-source.zip) ／ [SHA-256一覧](https://github.com/akyn171/SumikaLauncher/releases/download/v0.1.0-candidate41/SHA256SUMS.txt)
+
+### 候補41の更新履歴
+
+CPUコア数とメモリを選べるようになりました。互換描画で縮小した画面のクリック位置を修正し、Google Play版アズールレーン9.3.16の拡張データ読み取りに対応しています。[候補41の変更点と検証結果](https://github.com/akyn171/SumikaLauncher/releases/tag/v0.1.0-candidate41) ／ [過去のリリース](https://github.com/akyn171/SumikaLauncher/releases)
+
+候補32-public1を利用中の場合は、旧版を通常終了してバックアップし、「実行環境」を候補41の展開先へコピーしてください。高速GPU描画には、候補41のガイド指定版のMesaを追加します。配布EXEは未署名です。
 
 ## 初めて使うとき
 
